@@ -4,8 +4,10 @@
 
 ## Table of contents
 
+- [Motivation](#Motivation)
+  - [Abstract](#Abstract)
 - [Installation](#installation)
-- [Provenance](#Provenance)
+- [Provenance](#rovenance)
 - [Methods](#methods)
   - [Genome acquisition](#genome-acquisition)
   - [Euchromatin extraction](#euchromatin-extraction)
@@ -16,6 +18,14 @@
   - [Figure generation](#figure-generation)
 - [System requirements](#system-requirements)
 - [Benchmark](#benchmark)
+
+## Motivation
+
+This repository accompanies the manuscript [The ‘near T2T’ Canton-S assembly is inconsistent with other Canton-S genomes](https://www.biorxiv.org/content/10.64898/2026.11.19.767897v1). Below is the abstract summarizing the manuscript.
+
+### Abstract
+
+Canton-S is among the most widely used Drosophila melanogaster strains, underlying substantial community infrastructure, including serving as a wild-type strain for: genetics studies; studying phenotypes, especially in behavioral studies; and complex trait mapping studies among many others. The recent ‘near T2T’ assembly of Canton-S ([LIU et al.](https://www.nature.com/articles/s41467-025-67031-w)) is presented as delivering modern sequencing and assembly quality to the Drosophila community via this important strain. I find that this assembly is inconsistent with three other independently sequenced Canton-S genome assemblies on a magnitude comparable to differences between distinct strains, raising concerns about its genetic identity that the community should consider when choosing whether to adopt it as a resource.
 
 ## Installation
 
